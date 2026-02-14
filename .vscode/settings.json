@@ -1,0 +1,9 @@
+{
+    "robloxLsp.diagnostics.disable": [
+        "trailing-space",
+        "redefined-local"
+    ],
+    "robloxLsp.diagnostics.globals": [
+        "MovementComponent"
+    ]
+}

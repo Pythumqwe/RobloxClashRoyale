@@ -1,0 +1,45 @@
+{
+  "name": "Enumerable",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Utils": {
+        "$path": "src/ReplicatedStorage/Utils"
+      },
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Classess": {
+        "$path": "src/ReplicatedStorage/Classess"
+      },
+      "Enums": {
+        "$path": "src/ReplicatedStorage/Enums.lua"
+      },
+      "Configs": {
+        "$path": "src/ReplicatedStorage/Configs"
+      }
+    },
+
+    "ServerStorage": {
+      "Services": {
+        "$path": "src/ServerStorage/Services"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/ServerScriptService/Server.server.lua"
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayerScripts"
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/StarterCharacterScripts"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "enableModuleCollection": true,
+    "alwaysShowSubModules": false,
+    "ignoreEnvironment": false,
+    "clientDirectories": [],
+    "serverDirectories": []
+}
